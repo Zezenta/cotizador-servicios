@@ -4,7 +4,7 @@ Trabajo Formativo 2 [RC], Desarrollo de Software, Unidad 3. ESPAM MFL. Autor: V�
 
 Interfaz solo frontend para que los clientes de un emprendimiento de **soporte técnico, impresión y diseño digital** (llamado aquí *TecnoPrint*, un nombre ficticio) armen una cotización preliminar antes de pedir atención.
 
-- **Demo en línea:** https://cotizador-servicios.vercel.app
+- **Demo en línea:** https://cotizador-servicios-mu.vercel.app
 - **Ejecutar en local:** `npm install` y luego `npm run dev` (abre http://localhost:5173)
 - **Generar la versión de producción:** `npm run build` (crea la carpeta `dist/`)
 
