@@ -1,0 +1,11 @@
+/* Lo poco que Bootstrap no trae: ancho del selector de cantidad y la versión para imprimir */
+.cantidad { width: 8.5rem; }
+.cantidad input::-webkit-inner-spin-button { display: none; }
+.solo-imprimir { display: none; }
+
+@media print {
+  .no-imprimir { display: none !important; }
+  .solo-imprimir { display: block; }
+  .card { border: 0; box-shadow: none !important; }
+  .col-lg-5 { width: 100%; }
+}
